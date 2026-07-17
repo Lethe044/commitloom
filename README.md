@@ -15,14 +15,14 @@ python -m commitloom.cli
 
 Writing good commit messages is tedious. Bad commit messages are useless. commitloom fixes both:
 
-- **Reads your actual diff** — not just file names, the real code changes
-- **Conventional Commits format** — `feat`, `fix`, `refactor`, `docs`, and more
-- **Multiple options** — pick the best one, or edit it
-- **Auto-detects scope** — infers the affected area from changed files
-- **Recent commit context** — matches the style of your existing history
-- **Breaking change detection** — flags `!` and `BREAKING CHANGE` footer automatically
-- **Language support** — generate commit messages in any language
-- **Pipe-friendly** — `--print-only` for scripting and CI
+- **Reads your actual diff** - not just file names, the real code changes
+- **Conventional Commits format** - `feat`, `fix`, `refactor`, `docs`, and more
+- **Multiple options** - pick the best one, or edit it
+- **Auto-detects scope** - infers the affected area from changed files
+- **Recent commit context** - matches the style of your existing history
+- **Breaking change detection** - flags `!` and `BREAKING CHANGE` footer automatically
+- **Language support** - generate commit messages in any language
+- **Pipe-friendly** - `--print-only` for scripting and CI
 
 ---
 
